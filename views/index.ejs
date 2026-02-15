@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Capital Quiz</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js" defer></script>
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>🌍 Country Capital Quiz</h1>
+
+        <div class="score">
+            Score: <span><%= locals.score %></span>
+        </div>
+
+        <div class="question-box">
+            <h2><%= locals.country %></h2>
+        </div>
+
+        <form action="/submit" method="POST" class="quiz-form">
+            <input 
+                type="text" 
+                name="answer" 
+                placeholder="Enter capital city..." 
+                required
+                autocomplete="off"
+                autofocus
+                id="input"
+            >
+            <input type="submit" id="button" value="Submit">
+        </form>
+        
+        <div class="result" id="result" >
+            
+        </div>
+
+    </div>
+
+</body>
+</html>
